@@ -1,0 +1,32 @@
+.navbar{
+    display: flex;
+    align-content: center;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    margin-left: 70px;
+    font-size: 17px;
+}
+.navbar img{
+    width: 100px;
+    height: 70px;
+    margin-left: 50px;
+}
+.contact-us{
+    background-color: #004010;
+    color: white;
+    padding: 15px 25px;
+    font-size: 16px;
+}
+.arrowBtn{
+    padding: 15px 10px;
+   color: white;
+   margin-left: 10px;
+   font-size: 16px;
+    background-color: #004010;
+}

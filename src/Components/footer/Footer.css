@@ -1,0 +1,51 @@
+.footer{
+    background-color: #03141B;
+    color: white;
+}
+.nnpc-logo-box{
+    display: flex;
+}
+.left{
+    border-right: 1px solid #29373D;
+    width: max-content;
+    padding: 40px 30px;
+    padding-right: 30px;
+}
+.nnpc-logo-box img{
+    width:70px;
+    height: 40px;
+}
+.nnpc-logo-textBox{
+    font-size: 18px;
+    padding-left: 20px;
+    
+}
+.price-box{
+    display: flex;
+    gap: 40px;
+    align-content: center;
+    background-color: #102027;
+    padding: 20px 20px;
+}
+.price{
+    font-size: 25px;
+    border-right: 1px solid #29373D;
+    padding-right: 30px;
+}
+.price-deflations{
+    padding-top: 205px;
+}
+.priceUp{
+    color: #18C246;
+    font-size: 20px;
+}
+.product-name{
+    background-color: #1D6731;
+    padding: 10px 10px;
+    font-weight: 900px;
+    font-size: 19px;
+}
+.footer-text{
+    font-size: 12px;  
+    padding-top: 205px;
+}
